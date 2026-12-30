@@ -1,0 +1,10 @@
+build/
+/tools/
+/upstream/
+# from your own camera: never commit
+/roms/
+*.BIN
+*.CR3
+*.MMR
+*.MLV
+*.LOG
